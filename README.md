@@ -1,44 +1,47 @@
 ## Babu Somasundaram
 
-Co-Founder & Architect at [OGP Labs](https://ogplabs.com). Seventeen years of
-software. Two companies co-founded, one acquired after raising $3.7M with
-Comcast Ventures leading.
+Principal Engineer & Architect. I've been building software for 17 years, and I'm still the
+one writing the architecture docs and reviewing the pull requests.
 
-I build AI products end to end — architecture through production — and I direct
-and verify software built largely by AI coding agents.
+I co-founded Upcomer, which raised $3.7M with Comcast Ventures leading, grew to 5 million
+users and was acquired by Enthusiast Gaming. After that I spent two years as an enterprise
+architect on T-Mobile's cloud security and compliance programme (via UST).
 
-### What I'm building
+### What I built this year
 
-Two live AI products, where I own every layer:
+Four live AI products, from the first architecture sketch to the production deploy:
 
-- **[Consilo](https://consilo.ai)** — an AI operating system for small
-  businesses: autonomous agents for email, social and calendar, an AI Council
-  running four frontier models against one question in parallel, and a
-  generation suite grounded in the customer's own context.
-- **[DesignDuel](https://designduel.ai)** — AI website and app design that
-  produces every direction at once, in parallel, rather than one candidate at a
-  time.
+- **[Consilo](https://consilo.ai)**: a team of AI agents for small-business marketing. I built
+  the shared engine behind every agent: switching between AI models, pulling in the right
+  context with pgvector retrieval, and waiting for a person's approval before anything goes
+  public.
+- **[Variotype](https://variotype.com)**: several AI models design the same screen side by
+  side. I built the pipeline that runs them in parallel and streams results live, and the
+  MCP server that lets coding agents use it directly.
+- **[Kumiban](https://kumiban.com)**: a kanban board shared by people and their coding
+  agents. I built the MCP server and REST API agents work through, real-time boards on
+  Postgres, and decision gates where an agent stops and asks a person. Built in about ten
+  days. Fair Source and self-hostable:
+  [github.com/OGP-Labs/kumiban](https://github.com/OGP-Labs/kumiban).
+- **[BuyerChatter](https://buyerchatter.com)**: finds people on Reddit and LinkedIn who are
+  looking for what a business sells and drafts a reply, using cheaper models to sort and
+  stronger ones to write.
 
-Day to day that means multi-model routing, agent runtimes, retrieval over
-pgvector, structured outputs, streaming inference, and the release gates that
-keep any of it shippable.
+Across the four: over 2,000 releases to production and more than 16,000 automated tests.
+AI coding agents write much of the code, under a toolkit I built for them. The architecture,
+the tests that define correct and the final call on what ships stay with me.
 
 ### Public code
 
-Most of my work is private. The one worth your time here:
+- **[Kumiban](https://github.com/OGP-Labs/kumiban)**: the board above, Fair Source. One
+  `docker compose up` runs the app, worker, Postgres and storage.
+- **[Tamal](https://github.com/babus/tamal)**: read Malayalam in Tamil letters. An offline
+  Chrome extension that converts Malayalam script to Tamil script.
 
-**[Trivandrum Night Drive](https://github.com/babus/trivandrum-night-drive)** —
-415 km² of the real Thiruvananthapuram, baked out of OpenStreetMap into a single
-self-contained file. No framework, no bundler, no dependencies, no network calls
-at runtime. Pick a start and a destination, drive, and your trail prints as a
-journey receipt.
+### Open to new roles
 
-Every line on that receipt is computed from geometry — Ramer–Douglas–Peucker
-simplification, a spatial-hash grid for culling, ray-cast collision,
-Sutherland–Hodgman clipping. The only generated sentence is the title. Knowing
-where a model earns its place is most of the job.
-
-→ **[Drive it](https://babu.work/trivandrum-night-drive/)** (4.5 MB, best on wifi)
+Principal Engineer, Staff Engineer or Architect, where architecture, AI and cloud meet.
+Based in Trivandrum, India.
 
 ---
 
